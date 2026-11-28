@@ -2,9 +2,17 @@
 
 The website of Ivor Jüchtern UG, https://ivorjuechtern.de: German at the top level, English under `/english/`. It is a static site built by [generator.js](https://github.com/dahoum/generator.js) from Markdown in `content/` and the templates in `templates/`.
 
+## Branches and pull requests: the most important rule
+
+The owner asked for this, and it comes before everything else in this file.
+
+- **Never push to `main`.**
+- Every change goes on a branch and into a pull request: create the branch, push it, open the pull request.
+- **Never merge a pull request**, not even with auto-merge: only a human merges.
+
 ## Questions: one at a time
 
-The owner asked for this, and it matters more than anything below. A long list of questions is overwhelming, and hard to answer together with its follow-ups.
+The owner asked for this too, and after the rule above it matters more than anything below. A long list of questions is overwhelming, and hard to answer together with its follow-ups.
 
 - Write your questions into `BACKLOG.md`, under **Open questions**, as they come up, not into a reply. A question goes from there once it is resolved; what was decided goes where it belongs (the code, a document, an item of the backlog).
 - Ask **one question per message**. Say where you are, for example "Question 2 of 5", and give your recommendation with it when you have one.
@@ -14,7 +22,6 @@ The owner asked for this, and it matters more than anything below. A long list o
 
 ## Working on this repository
 
-- Every change goes through a branch and a pull request; the owner merges. Never push to `main`.
 - Refer to a pull request always by its full link, for example `https://github.com/<owner>/<repo>/pull/24`, never by its number alone.
 - For visual changes, show a mockup first (screenshots of before and after, desktop and phone) and wait for approval before building. The owner reviews on an iPad and a phone.
 - Check every page at desktop width and at phone width (390 px, iPhone): nothing may scroll sideways, long German words must hyphenate, not run off the screen.
@@ -29,7 +36,7 @@ npm run build        # writes public/
 ```
 
 - statichost.eu builds the site on every push to `main` (`statichost.yml`: `npm ci && npm run build`, publishes `public/`). `public/` is never committed.
-- generator.js is pinned by commit in `package-lock.json` (`resolved: …generator.js.git#<commit>`). To use a new generator version: merge its PR in dahoum/generator.js **with a merge commit** (a squash would drop the pinned commit), then update `version` and the commit in `package-lock.json`, and check that `npm ci` installs it.
+- generator.js is pinned by commit in `package-lock.json` (`resolved: …generator.js.git#<commit>`). To use a new generator version: the owner merges its PR in dahoum/generator.js **with a merge commit** (a squash would drop the pinned commit), then update `version` and the commit in `package-lock.json`, and check that `npm ci` installs it.
 - `generate.js` holds the settings: `siteUrl`, and the languages `de` (path `''`) and `en` (path `english`).
 
 ## Content
