@@ -63,6 +63,7 @@ content/<section>/<article>/images/           shared by both languages
 - Photo captions are smaller than the text and centred.
 - The home page content sits in one centred column with equal space left and right; the phone layout starts at 768 px.
 - The logo is "Ij" in Poiret One, white on black, top left; the language buttons "Deutsch" and "English" touch, top right.
+- A link to a person's LinkedIn page: the LinkedIn logo and our own arrow, after their name (`svg.linkedin-icon` in `style.css` describes it). Keep the arrow's shape.
 
 ## Photos and privacy
 

@@ -31,3 +31,7 @@ git fetch origin '+refs/pull/*/head:refs/remotes/pr/*' '+refs/heads/*:refs/remot
 ```
 
 then read the EXIF of every .jpg, .jpeg, .png and .heic those refs reach.
+
+## 2. Home page, reference box: the three logos on one line on the phone
+
+Asked for on 28 November 2026, not urgent ("not really a problem, but one line would be better"). At phone width (390 px, iPhone) the logos of De Hoop Pekso and Oliva Energy sit side by side and Phoenix Contact wraps onto a row of its own. The row is 358 px wide; the logos are 80 px (square), 102 px and 169 px wide, with gaps of 40 px (`2.5rem`), 431 px in all. To fit, the phone layout (`@media (max-width: 768px)` in `templates/style.css`) needs smaller logos, a smaller gap, or both: about 70 px less. Mockup first (desktop and phone), as for every visual change.
