@@ -2,6 +2,16 @@
 
 The website of Ivor Jüchtern UG, https://ivorjuechtern.de: German at the top level, English under `/english/`. It is a static site built by [generator.js](https://github.com/dahoum/generator.js) from Markdown in `content/` and the templates in `templates/`.
 
+## Questions: one at a time
+
+The owner asked for this, and it matters more than anything below. A long list of questions is overwhelming, and hard to answer together with its follow-ups.
+
+- Collect your questions in a list of your own (your task list or your notes), not in a reply.
+- Ask **one question per message**. Say where you are, for example "Question 2 of 5", and give your recommendation with it when you have one.
+- Stay on that question until it is resolved: discuss it, ask its follow-ups, then go on to the next one on the list.
+- A new question that comes up along the way, from the discussion or from the work, goes onto the list too, and is asked in its turn.
+- Go on until the list is empty. Questions still open when the work stops go into `BACKLOG.md`, so the next session can pick them up.
+
 ## Working on this repository
 
 - Every change goes through a branch and a pull request; the owner merges. Never push to `main`.
