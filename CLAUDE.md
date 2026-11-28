@@ -6,15 +6,16 @@ The website of Ivor Jüchtern UG, https://ivorjuechtern.de: German at the top le
 
 The owner asked for this, and it matters more than anything below. A long list of questions is overwhelming, and hard to answer together with its follow-ups.
 
-- Collect your questions in a list of your own (your task list or your notes), not in a reply.
+- Write your questions into `BACKLOG.md`, under **Open questions**, as they come up, not into a reply. A question goes from there once it is resolved; what was decided goes where it belongs (the code, a document, an item of the backlog).
 - Ask **one question per message**. Say where you are, for example "Question 2 of 5", and give your recommendation with it when you have one.
 - Stay on that question until it is resolved: discuss it, ask its follow-ups, then go on to the next one on the list.
-- A new question that comes up along the way, from the discussion or from the work, goes onto the list too, and is asked in its turn.
-- Go on until the list is empty. Questions still open when the work stops go into `BACKLOG.md`, so the next session can pick them up.
+- A new question that comes up along the way, from the discussion or from the work, goes into `BACKLOG.md` too, and is asked in its turn.
+- Go on until the list is empty. Questions still open when the work stops stay in `BACKLOG.md`, so the next session picks them up there.
 
 ## Working on this repository
 
 - Every change goes through a branch and a pull request; the owner merges. Never push to `main`.
+- Refer to a pull request always by its full link, for example `https://github.com/<owner>/<repo>/pull/24`, never by its number alone.
 - For visual changes, show a mockup first (screenshots of before and after, desktop and phone) and wait for approval before building. The owner reviews on an iPad and a phone.
 - Check every page at desktop width and at phone width (390 px, iPhone): nothing may scroll sideways, long German words must hyphenate, not run off the screen.
 - When a change should not alter the look (a clean-up), compare screenshots of every page before and after, pixel by pixel.

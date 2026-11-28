@@ -2,6 +2,12 @@
 
 Open work on this repository, written so a later session can pick it up. An item goes once it is done.
 
+## Open questions
+
+Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
+
+None at the moment.
+
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
 Found on 24 November 2026. The history of `main` was cleaned of these photos, but GitHub keeps every pull request's commits, and anyone can still open the photos through **pull requests #1, #2 and #3** ("Files changed"). No branch reaches them any more. Both carry GPS coordinates of where they were taken:
