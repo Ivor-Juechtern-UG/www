@@ -10,7 +10,7 @@ None at the moment.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
-Found on 24 November 2026. The history of `main` was cleaned of these photos, but GitHub keeps every pull request's commits, and anyone can still open the photos through **pull requests #1, #2 and #3** ("Files changed"). No branch reaches them any more. Both carry GPS coordinates of where they were taken:
+Found on 24 November 2026. The history of `main` was cleaned of these photos, but GitHub keeps every pull request's commits, and anyone can still open the photos through the pull requests https://github.com/Ivor-Juechtern-UG/www/pull/1, https://github.com/Ivor-Juechtern-UG/www/pull/2 and https://github.com/Ivor-Juechtern-UG/www/pull/3 ("Files changed"). No branch reaches them any more. Both carry GPS coordinates of where they were taken:
 
 | File | Blob |
 | --- | --- |
@@ -21,7 +21,7 @@ The live site is not affected: the build removes photo metadata (generator.js), 
 
 To remove them, one of:
 
-1. **Ask GitHub Support** to remove pull requests #1–#3 and their cached views (GitHub Docs: "Removing sensitive data from a repository", the part on pull requests and support).
+1. **Ask GitHub Support** to remove these three pull requests and their cached views (GitHub Docs: "Removing sensitive data from a repository", the part on pull requests and support).
 2. **Recreate the repository** from the clean `main`: a new repository, `main` pushed to it, statichost.eu pointed at it, the old one deleted. Open pull requests and their discussions do not come along.
 
 Done when a scan of every ref finds no image with GPS data:
