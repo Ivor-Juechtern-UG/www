@@ -7,6 +7,7 @@ Open work on this repository, written so a later session can pick it up. An item
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
 1. The caption of the SPS photo (https://github.com/Ivor-Juechtern-UG/www/pull/27): name Daniel Buschatzky's role? The owner suggests "Ivor Jüchtern with Phoenix Contact's speaker for the PLCnext Community, Daniel Buschatzky", the LinkedIn link right after the name. Public sources: the PLCnext Community's webinar page of 19 May 2022 calls him "technology manager for the automation system PLCnext Technology from Phoenix Contact" and "product owner for the PLCnext Store"; he speaks at the community's webinars and answers in its forum. None calls him the community's speaker, and in German "Sprecher" reads as spokesperson. Recommendation: ask Daniel for the title he wants; until then a wording the sources carry, such as "Ivor Jüchtern with Daniel Buschatzky of Phoenix Contact (PLCnext Technology)".
+2. "Use case", not "case study" (the owner, 28 November 2026): the English texts now say "use case" ("Read the use case"). Which German word replaces "Fallstudie" (button "Zur Fallstudie", the SPS sentence, the photo's description)? "Anwendungsfall" (the literal translation), "Anwendungsbeispiel", or "Use Case" as in English. Recommendation: "Anwendungsbeispiel" ("Zum Anwendungsbeispiel"), the usual German word for a project a manufacturer shows.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
