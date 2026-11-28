@@ -6,7 +6,7 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-1. "All this should be linked" (28 November 2026): which links are meant? The repository's About box on GitHub has no website set, and the README names ivorjuechtern.de without linking to it. Recommendation: set the About box's website to https://ivorjuechtern.de (the owner does this on GitHub; Claude's tools cannot) and make the README's title a link to the site.
+None at the moment.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
