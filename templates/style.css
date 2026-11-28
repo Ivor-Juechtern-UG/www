@@ -355,6 +355,12 @@ figure.reference-photo
     margin: 0;
 }
 
+/* The photo links to its full size, 1932 x 2576 */
+figure.reference-photo > a
+{
+    display: block;
+}
+
 figure.reference-photo img
 {
     display: block;
