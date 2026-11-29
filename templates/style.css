@@ -233,7 +233,7 @@ img.home-image
 }
 
 /*
- * Home page: reference (case study) with key figures between two thin lines
+ * Home page: reference (use case) with key figures between two thin lines
  */
 
 section.reference
@@ -341,7 +341,7 @@ a.reference-button
     border: 1px solid #000000;
 }
 
-/* Below the button: where the case study was presented, then the photo
+/* Below the button: where the use case was presented, then the photo
    from the stand with its caption */
 .reference-presented
 {
@@ -353,6 +353,12 @@ figure.reference-photo
     width: fit-content;
     max-width: 100%;
     margin: 0;
+}
+
+/* The photo links to its full size, 1932 x 2576 */
+figure.reference-photo > a
+{
+    display: block;
 }
 
 figure.reference-photo img

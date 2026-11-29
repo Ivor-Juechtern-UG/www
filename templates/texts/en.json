@@ -17,9 +17,10 @@
   "referenceHeating": "Electric heating",
   "referenceCycle": "Control cycle",
   "referenceText": "We developed an energy management system for Oliva Energy on PLCnext Control that steers solar power at De Hoop Pekso as a replacement for gas.",
-  "referenceButton": "Read the case study",
-  "referencePresented": "Phoenix Contact showcased the case study at its stand at the SPS (Smart Production Solutions) 2026 trade fair in Nuremberg, on a double-sided poster with a 3D model of a cement bag.",
-  "referencePhotoAlt": "Ivor Jüchtern and Daniel Buschatzky at the poster of the case study, at the Phoenix Contact stand",
+  "referenceButton": "Read the use case",
+  "referencePresented": "Phoenix Contact showcased the use case at its stand at the SPS (Smart Production Solutions) 2026 trade fair in Nuremberg: on a double-sided poster with a 3D model of a cement bag.",
+  "referencePhotoAlt": "Ivor Jüchtern and Daniel Buschatzky at the poster of the use case, at the Phoenix Contact stand",
   "referencePhotoWith": "with",
+  "referencePhotoCompany": "of Phoenix Contact",
   "referenceLinkedIn": "on LinkedIn"
 }
