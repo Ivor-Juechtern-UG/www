@@ -71,11 +71,22 @@ content/<section>/<article>/images/           shared by both languages
 - The home page content sits in one centred column with equal space left and right; the phone layout starts at 768 px.
 - The logo is "Ij" in Poiret One, white on black, top left; the language buttons "Deutsch" and "English" touch, top right.
 - A link to a person's LinkedIn page: the LinkedIn logo and our own arrow, after their name (`svg.linkedin-icon` in `style.css` describes it). Keep the arrow's shape.
+- A photo that opens at full size shows our own small white magnifying glass with a plus in its bottom right corner (`svg.zoom-icon` in `style.css`). Like the arrow, it follows Poiret One: thin lines, cut ends, no line touching another. Keep its shape.
 
 ## Photos and privacy
 
-- The repository is public. A photo must carry no GPS location or other metadata when it is committed: check it (EXIF) before every commit, and strip it if needed. The build removes metadata from the published site, but not from the repository.
+- The repository is public. A photo must carry no GPS location or other metadata when it is committed: check it before every commit (`tools/check-photos.py`), and strip it if needed (`tools/prepare-photo.py`). The build removes metadata from the published site, but not from the repository.
 - Old pull requests still hold two photos with GPS locations; see `BACKLOG.md`.
+
+## Tools
+
+`tools/` holds the scripts used on this site; they are not part of the build. Save a new one there too, with a note on how to run it at its top, and list it here.
+
+- `prepare-photo.py`: a photo made ready for the site: upright, sRGB, optionally smaller, without metadata.
+- `check-photos.py`: lists the images that carry metadata (GPS, EXIF, XMP, ...); run it before committing a photo.
+- `screenshots.js`: every page of a build at desktop and at phone width, and the pages that scroll sideways.
+- `compare-screenshots.py`: two folders of screenshots compared pixel by pixel, for example the builds of `main` and of a branch.
+- `icons.py`: our own icons (the arrow, the magnifying glass with a plus), drawn from their measurements; prints the SVG for `templates/index.html`.
 
 ## Open work
 

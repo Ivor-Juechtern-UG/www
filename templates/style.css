@@ -359,6 +359,23 @@ figure.reference-photo
 figure.reference-photo > a
 {
     display: block;
+    position: relative;
+}
+
+/* A small white magnifying glass with a plus, in the photo's bottom right
+   corner: the photo opens at full size. Drawn like our arrow (see
+   svg.linkedin-icon): thin lines, cut ends (the handle's horizontally, the
+   plus's parallel to the handle), and no line touching another. The shape
+   is in templates/index.html. */
+svg.zoom-icon
+{
+    position: absolute;
+    right: 0.7rem;
+    bottom: 0.7rem;
+    width: 1.3rem;
+    height: 1.3rem;
+    color: #ffffff;
+    overflow: visible;
 }
 
 figure.reference-photo img

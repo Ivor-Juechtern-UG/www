@@ -39,3 +39,13 @@ Asked for on 28 November 2026, not urgent ("not really a problem, but one line w
 ## 3. Later, only if more photos should open at full size: a feature for generator.js
 
 Decided on 29 November 2026: not now. generator.js removes metadata from photos and keeps them upright, nothing more: an image in an article becomes a plain `<img>` with its caption, without a link to a larger version and without a smaller version for the page. The SPS photo on the home page links to its full size by hand, in `templates/index.html`, with both sizes prepared by hand (`sps-2026.jpg`, 900 x 1200, and `sps-2026-large.jpg`, 1932 x 2576). If more photos should do the same, generator.js could make the smaller version itself and link it to the full-size file; it would need a way to resize images (a new dependency).
+
+## 4. Two images on `main` still carry harmless metadata
+
+Found on 29 November 2026 with `tools/check-photos.py`. Nothing private and no location, but CLAUDE.md asks for no metadata at all:
+
+- `content/computer-science/death-by-quality/images/mutation-tests.png`: EXIF and XMP with its resolution (144 dpi), its size and the comment "Screenshot".
+- `templates/images/references/phoenix-contact.png`: text chunks with the dates the file was saved (`date:create`, `date:modify`, `date:timestamp`).
+
+The published site is not affected (the build removes metadata). To do: save both without metadata, check that they look the same pixel by pixel, and run `tools/check-photos.py` until it finds none.
+
