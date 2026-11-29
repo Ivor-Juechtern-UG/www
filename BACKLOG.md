@@ -6,7 +6,7 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-1. A feature for generator.js? It has none for photos beyond removing metadata (and keeping them upright): an image in an article becomes a plain `<img>` with its caption, no link to a larger version, no smaller version for the page. The SPS photo on the home page links to its full size by hand, in the template, with two sizes prepared by hand. Should generator.js do this for every photo: show a smaller version on the page and link it to the full-size file? It would need a way to resize images (a new dependency, or the sizes still prepared by hand). Recommendation: not now; only if more photos should open at full size.
+None at the moment.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
@@ -35,3 +35,7 @@ then read the EXIF of every .jpg, .jpeg, .png and .heic those refs reach.
 ## 2. Home page, reference box: the three logos on one line on the phone
 
 Asked for on 28 November 2026, not urgent ("not really a problem, but one line would be better"). At phone width (390 px, iPhone) the logos of De Hoop Pekso and Oliva Energy sit side by side and Phoenix Contact wraps onto a row of its own. The row is 358 px wide; the logos are 80 px (square), 102 px and 169 px wide, with gaps of 40 px (`2.5rem`), 431 px in all. To fit, the phone layout (`@media (max-width: 768px)` in `templates/style.css`) needs smaller logos, a smaller gap, or both: about 70 px less. Mockup first (desktop and phone), as for every visual change.
+
+## 3. Later, only if more photos should open at full size: a feature for generator.js
+
+Decided on 29 November 2026: not now. generator.js removes metadata from photos and keeps them upright, nothing more: an image in an article becomes a plain `<img>` with its caption, without a link to a larger version and without a smaller version for the page. The SPS photo on the home page links to its full size by hand, in `templates/index.html`, with both sizes prepared by hand (`sps-2026.jpg`, 900 x 1200, and `sps-2026-large.jpg`, 1932 x 2576). If more photos should do the same, generator.js could make the smaller version itself and link it to the full-size file; it would need a way to resize images (a new dependency).
