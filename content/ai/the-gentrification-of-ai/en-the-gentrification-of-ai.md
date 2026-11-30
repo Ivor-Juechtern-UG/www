@@ -3,7 +3,7 @@ title: The Gentrification of AI
 draft: true
 authors: 
 image: images/1.jpeg
-explanation: A Gründerzeit façade, a rainbow flag in the window.
+explanation: Prenzlauer Berg, Berlin, August 2023: a Gründerzeit façade, a rainbow flag in the window.
 ---
 
 Every city that has ever been cool knows the cycle.
