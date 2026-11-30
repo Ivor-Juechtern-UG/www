@@ -6,6 +6,10 @@ authors:
 
 Large language models as we know them today cannot end a long wave, because they lack the human experience that marks it.
 
+By a long wave I mean a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
+
+Some long waves end in revolutions. The French Revolution began with the writers and thinkers. *[A few more long waves, mentioned briefly: to be written.]*
+
 I will give an example which might shock you. It will need your discerning power to see what it is about.
 
 I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Most people know his late years: the old man in the bathrobe, and the Playboy bunnies. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. In the 1960s he wrote *The Playboy Philosophy*, a long series of editorials against puritanism and censorship. *[More findings: to be written.]*
@@ -17,11 +21,6 @@ D. H. Lawrence wrote, in *Studies in Classic American Literature* (1923): "Never
 After the Second World War the world was devastated. People were tired of war and wanted peace and quiet. Out of that came the suffocating America of the 1950s: the man married his high-school sweetheart, she stayed at home in the suburb with the children and bought vacuum cleaners from travelling salesmen, and he worked in the city.
 
 Then came Hugh Hefner, who said: no, I don't want to live like this. Playboy followed in 1953. Seen from today, it objectified women. It also published some of the best interviews of its time, long and serious conversations with Miles Davis, Malcolm X, Martin Luther King, Jimmy Carter, and John Lennon and Yoko Ono.
-
-This is what I call a long wave: a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
-
-Some long waves end in revolutions. The French Revolution began with the writers and thinkers. *[More examples of long waves: to be written.]*
-
 ## The pamphlet
 
 A pamphlet like this is not written from knowledge. It is written from a pressure the writer feels in their own life, inside the society that produces it: the boredom of the suburb, the marriage that came too early, the career that was never a choice. The writer is one of the suffocating. That is why other people recognise themselves in it at once.
