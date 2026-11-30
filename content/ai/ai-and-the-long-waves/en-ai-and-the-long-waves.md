@@ -21,6 +21,7 @@ D. H. Lawrence wrote, in *Studies in Classic American Literature* (1923): "Never
 After the Second World War the world was devastated. People were tired of war and wanted peace and quiet. Out of that came the suffocating America of the 1950s: the man married his high-school sweetheart, she stayed at home in the suburb with the children and bought vacuum cleaners from travelling salesmen, and he worked in the city.
 
 Then came Hugh Hefner, who said: no, I don't want to live like this. Playboy followed in 1953. Seen from today, it objectified women. It also published some of the best interviews of its time, long and serious conversations with Miles Davis, Malcolm X, Martin Luther King, Jimmy Carter, and John Lennon and Yoko Ono.
+
 ## The pamphlet
 
 A pamphlet like this is not written from knowledge. It is written from a pressure the writer feels in their own life, inside the society that produces it: the boredom of the suburb, the marriage that came too early, the career that was never a choice. The writer is one of the suffocating. That is why other people recognise themselves in it at once.
