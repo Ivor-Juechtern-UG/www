@@ -14,6 +14,8 @@ Long social waves, similar to the long waves in economics, for the purpose of th
 
 By a long wave I mean a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
 
+In order to prove our statement, we will look into where the end of the long waves takes place and where the beginning of the new wave takes place. There are many such. This is widely known in art history and in music history: the cultural periods are very clearly known, a period of this and then a period of that.
+
 Some long waves end in revolutions. The French Revolution began with the writers and thinkers.
 
 I will give an example which might shock you. It will need your discerning power to see what it is about.
