@@ -2,7 +2,7 @@
 title: The Gentrification of AI
 draft: true
 authors: 
-image: images/facade-rainbow-flag.jpg
+image: images/1.jpeg
 explanation: A Gründerzeit façade, a rainbow flag in the window.
 ---
 
