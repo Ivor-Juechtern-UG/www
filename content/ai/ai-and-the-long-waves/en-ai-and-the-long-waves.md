@@ -4,9 +4,11 @@ draft: true
 authors: 
 ---
 
+Large language models as we know them today cannot end a long wave, because they lack the human experience that marks it.
+
 I will give an example which might shock you. It will need your discerning power to see what it is about.
 
-I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. *[More findings: to be written.]*
+I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Most people know his late years: the old man in the bathrobe, and the Playboy bunnies. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. In the 1960s he wrote *The Playboy Philosophy*, a long series of editorials against puritanism and censorship. *[More findings: to be written.]*
 
 D. H. Lawrence wrote, in *Studies in Classic American Literature* (1923): "Never trust the artist. Trust the tale. The proper function of a critic is to save the tale from the artist who created it."
 
@@ -17,6 +19,8 @@ After the Second World War the world was devastated. People were tired of war an
 Then came Hugh Hefner, who said: no, I don't want to live like this. Playboy followed in 1953. Seen from today, it objectified women. It also published some of the best interviews of its time, long and serious conversations with Miles Davis, Malcolm X, Martin Luther King, Jimmy Carter, and John Lennon and Yoko Ono.
 
 This is what I call a long wave: a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
+
+Some long waves end in revolutions. The French Revolution began with the writers and thinkers. *[More examples of long waves: to be written.]*
 
 ## The pamphlet
 
