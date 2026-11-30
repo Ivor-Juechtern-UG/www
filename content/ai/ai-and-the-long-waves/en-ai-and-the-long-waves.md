@@ -10,8 +10,6 @@ Large language models as we know them today cannot end a long wave, because they
 
 LLMs can neither predict the end of the long waves nor start the future, because they lack basic humanity.
 
-*[Three versions of the mission statement: one to be chosen.]*
-
 By a long wave I mean a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
 
 Some long waves end in revolutions. The French Revolution began with the writers and thinkers. *[A few more long waves, mentioned briefly: to be written.]*
