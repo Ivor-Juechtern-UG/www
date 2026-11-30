@@ -18,6 +18,8 @@ In order to prove our statement, we will look into where the end of the long wav
 
 Some long waves end in revolutions. The French Revolution began with the writers and thinkers.
 
+In order to provide an example which everybody will understand, and which will also shock a little, entertain and educate, I will look at a very curious ender of a previous wave and beginner of a new wave.
+
 I will give an example which might shock you. It will need your discerning power to see what it is about.
 
 I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Most people know his late years: the old man in the bathrobe, and the Playboy bunnies. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. In the 1960s he wrote *The Playboy Philosophy*, a long series of editorials against puritanism and censorship.
