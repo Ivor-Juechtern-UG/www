@@ -10,7 +10,7 @@ Large language models as we know them today cannot end a long wave, because they
 
 LLMs can neither predict the end of the long waves nor start the future, because they lack basic humanity.
 
-Long social waves, for the purpose of this article, are periods of a social state between two major social changes. One such long social wave can be considered the time since the Second World War, which was a period of huge loss of life, through the 50s, until the sexual revolution in the 60s, where people wanted to escape the social rigidity established in the 50s, which in turn came to happen because of the infinite uncertainty introduced by the war, so people rightfully wanted to have peace and quiet.
+Long social waves, similar to the long waves in economics, for the purpose of this article, are periods of a social state between two major social changes. One such long social wave can be considered the time since the Second World War, which was a period of huge loss of life, through the 50s, until the sexual revolution in the 60s, where people wanted to escape the social rigidity established in the 50s, which in turn came to happen because of the infinite uncertainty introduced by the war, so people rightfully wanted to have peace and quiet.
 
 By a long wave I mean a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
 
