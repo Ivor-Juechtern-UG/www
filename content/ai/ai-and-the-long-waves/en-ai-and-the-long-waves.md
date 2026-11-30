@@ -22,6 +22,22 @@ In order to provide an example which everybody will understand, and which will a
 
 The recent generations, who might or might not remember Hugh Hefner, most likely remember an old guy in a bathrobe surrounded by scantily clad women. It was not always so. Hugh Hefner began in the 50s, when American society had stagnated in the suburban houses, with a wife at home and the men working in the city.
 
+Hugh Hefner said no. Looking from today's perspective, from a gender perspective and from a feminist perspective, we can see many wrong things about him. But we should look closer, and see someone who said no.
+
+Now let's look into this no. How did this no happen? And why can a large language model not feel this early no? I am talking here about the early noes. I am not talking about the analysis of what happened in the 50s, written decades later. I am talking about the first, early noes.
+
+The best example to illustrate this is the song "The Revolution Will Not Be Televised".
+
+The early noes reflect. The early noes are people who, like all other people, feel what is going on, and in whose hearts and minds this crystallizes, and who then speak. What happens then is like the crystallization in supercooled water. Supercooled water is water which is liquid at a temperature below zero. That is possible when the water is so pure that there is no centre of crystallization, because for water to turn into solid ice, the crystallization has to start somewhere. In very pure water, it is possible that it is below zero and liquid. What happens then is that when a tiny crystal is introduced, a speck of dust or a grain of sand, suddenly the whole glass turns into solid ice with a bang.
+
+This is what happens in society. All this state of mind, this state of heart, all these feelings which have accumulated for years and years, and then comes this first no. I am not saying there is one no. I am not saying Hugh Hefner was the first or the only one, but he was one of the first who said: no, I want a different society. And he created it.
+
+Now we have the bad Hugh Hefner, but there is also the good Hugh Hefner. Hugh Hefner's Playboy magazine published some of the best interviews ever in the history of journalism: Martin Luther King, Malcolm X, Steve Jobs, who is quoted as saying that his Playboy interview was his best media experience ever, and John Lennon. Hugh Hefner was famously threatened, and also very comically threatened: when he was about to publish one of the civil rights movement interviews, he received threats from people who said they would stop reading Playboy magazine if he published the interview. And they published it nevertheless.
+
+If we put the Playboy example a bit into the background (with this example I wanted to wake you up a little, to give you a bit of information and different views, and to enrich your worldview), we will see the core point of this article: long social waves end with people who express what everybody else feels.
+
+Now, can an LLM, talking to everybody, pick up trends? Probably. But if we go back to "The Revolution Will Not Be Televised", maybe a better article, a second article, would be: will the LLMs bring a revolution? Which is an interesting question. And I believe no, because the LLMs do not have our feelings, do not have our bodies, do not have our dreams and aspirations, or fears. But above all, they also don't have this immense dream and inspiration in knowing that we have an end. This is probably one of the most brutally human things: to know that you have an end, and yet to dream. We have David Attenborough, who is a hundred, and who still dreams. And it is something that the LLMs don't have.
+
 I will give an example which might shock you. It will need your discerning power to see what it is about.
 
 I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Most people know his late years: the old man in the bathrobe, and the Playboy bunnies. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. In the 1960s he wrote *The Playboy Philosophy*, a long series of editorials against puritanism and censorship.
