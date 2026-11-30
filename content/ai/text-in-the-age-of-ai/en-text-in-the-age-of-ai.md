@@ -56,6 +56,17 @@ More voices on who speaks, and on writing and thinking:
 - Dijkstra, late 1970s (*On the foolishness of "natural language programming"*): ordinary language is too vague to instruct machines; formal notation exists to escape that vagueness. The provocation today: we program AI in natural language, held in place by precise texts such as a CONTRIBUTING.md.
 - He thought in writing: more than 1,300 notes, the EWDs, many by hand w/ a fountain pen.
 
+## Model habits
+
+A language model writes with habits, as a person does, but the same habits in millions of texts at once. They are the fingerprint of text no one has written.
+
+- Words it reaches for: *delve*, *tapestry*, *intricate*, *underscore*, *pivotal*, *showcase*. Kobak and others counted them in millions of PubMed abstracts: after ChatGPT, *delves* appeared far more often than before (*Delving into ChatGPT usage in academic writing through excess vocabulary*, 2024).
+- Shapes it reaches for: "not X, but Y"; three of everything; the dash for drama; the bold lead-in before each bullet; the summary at the end that repeats what was just said.
+- Manners: praise for the question, "it's important to note", hedging before each claim, and an offer at the end, "Would you like me to …?"
+- Where they come from: the model is trained to please the readers who rate it, so it learns what sounds helpful and polished, not what is said plainly.
+- Why it matters here: a habit repeated without a writer behind it is style without a speaker (see Who speaks when AI writes?). Readers learn to spot it, and once they do, they stop reading closely.
+- We steer the habits away with text again: rules in a CLAUDE.md or a CONTRIBUTING.md, "no preamble", "one thing per message", "the answer first". Text against text (see AI makes it stronger).
+
 ## What may change
 
 - Who writes it, and how much of it is read closely (see Value in the Age of AI).
@@ -65,3 +76,4 @@ More voices on who speaks, and on writing and thinking:
 - Ong's own words, for a quote
 
 - Check the Wittgenstein and Popper wording against the books
+- Kobak et al., 2024: the exact figures for *delves*, and where the paper was published
