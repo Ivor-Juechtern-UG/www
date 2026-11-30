@@ -6,7 +6,7 @@ authors:
 
 I will give an example which might shock you. It will need your discerning power to see what it is about.
 
-I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. *[The findings: to be written.]*
+I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. Some of the real history of the man has been lost: he was a really hard-working person who wanted to change society. *[More findings: to be written.]*
 
 D. H. Lawrence wrote, in *Studies in Classic American Literature* (1923): "Never trust the artist. Trust the tale. The proper function of a critic is to save the tale from the artist who created it."
 
