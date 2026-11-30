@@ -4,11 +4,11 @@ draft: true
 authors: 
 ---
 
-Working notes for an article.
+I will give an example which might shock you. It will need your discerning power to see what it is about.
 
-Societies change at the end of long waves. A long wave is a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Then someone writes something, and it works like a revolutionary pamphlet, with a power out of all proportion to its size.
+I did a long study of Hugh Hefner and Playboy magazine, and some of my findings surprised me. *[The findings: to be written.]*
 
-This article asks whether a large language model could write that pamphlet.
+D. H. Lawrence wrote, in *Studies in Classic American Literature* (1923): "Never trust the artist. Trust the tale. The proper function of a critic is to save the tale from the artist who created it."
 
 ## A long wave
 
@@ -16,9 +16,7 @@ After the Second World War the world was devastated. People were tired of war an
 
 Then came Hugh Hefner, who said: no, I don't want to live like this. Playboy followed in 1953. Seen from today, it objectified women. It also published some of the best interviews of its time, long and serious conversations with Miles Davis, Malcolm X, Martin Luther King, Jimmy Carter, and John Lennon and Yoko Ono.
 
-The same wave produced a second pamphlet, from the other side of the same suburb. In 1963 Betty Friedan published *The Feminine Mystique*, about the housewife's "problem that has no name".
-
-Other long waves have ended the same way. They don't all need to be listed.
+This is what I call a long wave: a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
 
 ## The pamphlet
 
@@ -35,5 +33,5 @@ How could it write the pamphlet?
 - **The pull to the centre.** A language model is drawn toward the most likely continuation, the centre of everything it has read. The pamphlet is the least likely text of its time; it comes from the edge of the wave, from the one person who says no. The same mechanism shows when such a model is used for fiction: vivid details concentrate, subtle ones dissolve into the average.
 - **Trained toward balance.** Models are trained to be balanced and agreeable, so they are anti-revolutionary by construction.
 - **Somebody stands behind it.** A pamphlet's power is not only its words but a person who stands behind them and pays a price. Hefner put his name and his money on it. A text with nobody behind it carries no such power, even if the words were the same.
-- **A counterpoint.** A model has read millions of people's private expressions of a pressure. It might notice the problem that has no name before anyone names it: a mirror, or the instrument of the person who feels it, but not the one who says no.
+- **A counterpoint.** A model has read millions of people's private expressions of a pressure. It might notice a pressure before anyone names it: a mirror, or the instrument of the person who feels it, but not the one who says no.
 - **The term.** In economics, "long waves" already means Kondratiev's cycles of fifty years or so. This article means cultural and social states; it may need to say so.
