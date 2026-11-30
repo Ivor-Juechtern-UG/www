@@ -4,7 +4,11 @@ draft: true
 authors: 
 ---
 
+In this article, we're going to demonstrate why AI, or large language models, cannot end long social waves and cannot start new ones.
+
 Large language models as we know them today cannot end a long wave, because they lack the human experience that marks it.
+
+LLMs can neither predict the end of the long waves nor start the future, because they lack basic humanity.
 
 By a long wave I mean a cultural and social state that lasts for decades and slowly builds a pressure. People feel it long before they can name it. Societies change at the end of such waves, when someone writes something that works like a revolutionary pamphlet, with a power out of all proportion to its size.
 
