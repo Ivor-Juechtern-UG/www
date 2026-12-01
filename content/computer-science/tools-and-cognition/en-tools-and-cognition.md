@@ -6,6 +6,8 @@ authors:
 
 *The design of digital products and their interfaces*
 
+When I once bought a bicycle, I wanted a stronger dynamo: there are dynamos of three watts and of six. The man in the shop told me to think about it. A person on a bicycle has about 150 watts of power, he said, and for that, three watts more is a real difference. The mind is the same: we have a limited power each day, and each minute spent on managing tasks is taken from the tasks. Charities are measured the same way, by their administration costs.
+
 In 1956, the psychologist George A. Miller found that a person can hold about seven things in mind at once, plus or minus two. In 2001, Nelson Cowan looked again and found about four. Mine is five to seven: five I handle, seven is already pushing it.
 
 A short list is a list. A long list is a mental blockage. Faced with 150 things, I fall into a stupor and do nothing. Faced with seven things that are not the most important seven, I fall into a stupor too.
@@ -20,7 +22,8 @@ Tools are helpful:
 ## To develop
 
 - Gantt charts: a task with a deadline has a volume of work, and planning it becomes Gantt planning, which suffers from the same problem. All tools that humans use do.
-- Getting Things Done and similar methods: the cost of managing the system itself.
+- Getting Things Done and similar methods: the cost of managing the system itself. Systems of tasks turn promises into tasks and cut them off from the person they are for.
+- Ambition bigger than any system: doable only at a very low cost of management, today only with AI, which has no reliable memory of its own.
 - The fallacy that a tool knows what is important: it knows the world only as far as we write it down.
 - Pareto triage: the few things that resolve most of the drama.
 
