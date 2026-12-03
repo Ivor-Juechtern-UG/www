@@ -6,25 +6,7 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-The event box for World of Concrete Europe 2027 (21 to 24 April 2027, Paris-Nord Villepinte) is built, with the logo retraced as SVG. Its texts are drafts; the owner wrote a first text on 3 December 2026, which is being reviewed:
-
-> We are attending EVENT NAME FROM TO IN PARIS.
->
-> We will bring our study on Gas Replacement with Renewable Energy, Measurement and Utilisation of Missed Opportunities in Precast Concrete Plants, as well as our energy management capabilities and our capabilities to steer machines, processes and procurement based on available and predicted energy.
-
-The text as reviewed so far (the study is the full work; the use case below the box is a derived and much shortened part of it, decided 3 December 2026; procurement means both, of energy and of materials; the energy management capabilities and the capabilities to steer are two things, both named; decided the same day):
-
-> We are attending World of Concrete Europe, from 21 to 24 April 2027 in Paris.
->
-> We will bring our study on precast concrete plants: how to replace gas with renewable energy, and how to measure and use missed opportunities. The use case below is a short excerpt from this study. We will also bring our energy management capabilities, and our capabilities to steer machines, processes and the procurement of energy and materials, all based on the energy that is available now and the energy that is predicted.
-
-> Wir nehmen an der World of Concrete Europe teil, vom 21. bis 24. April 2027 in Paris.
->
-> Wir bringen unsere Studie über Betonfertigteilwerke mit: wie man Gas durch erneuerbare Energie ersetzt, und wie man verpasste Gelegenheiten misst und nutzt. Das Anwendungsbeispiel unten ist ein kurzer Auszug aus dieser Studie. Außerdem bringen wir unsere Kompetenz im Energiemanagement mit, und unsere Kompetenz, Maschinen, Prozesse und den Einkauf von Energie und Material zu steuern: alles auf Grundlage der Energie, die jetzt verfügbar ist, und der Energie, die vorhergesagt wird.
-
-Open, before the text goes on the site:
-
-1. **The label in German**: "Messe" (as now) or "Event"?
+None at the moment.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
