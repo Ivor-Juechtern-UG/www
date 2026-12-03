@@ -12,11 +12,20 @@ The event box for World of Concrete Europe 2027 (21 to 24 April 2027, Paris-Nord
 >
 > We will bring our study on Gas Replacement with Renewable Energy, Measurement and Utilisation of Missed Opportunities in Precast Concrete Plants, as well as our energy management capabilities and our capabilities to steer machines, processes and procurement based on available and predicted energy.
 
+The text as reviewed so far (the study is the full work; the use case below the box is a derived and much shortened part of it, decided 3 December 2026):
+
+> We are attending World of Concrete Europe, from 21 to 24 April 2027 in Paris.
+>
+> We will bring our study on precast concrete plants: how to replace gas with renewable energy, and how to measure and use missed opportunities. The use case below is a short excerpt from this study. We will also bring our energy management: we steer machines, processes and procurement by the energy that is available now and by the energy that is predicted.
+
+> Wir nehmen an der World of Concrete Europe teil, vom 21. bis 24. April 2027 in Paris.
+>
+> Wir bringen unsere Studie über Betonfertigteilwerke mit: wie man Gas durch erneuerbare Energie ersetzt, und wie man verpasste Gelegenheiten misst und nutzt. Das Anwendungsbeispiel unten ist ein kurzer Auszug aus dieser Studie. Außerdem bringen wir unser Energiemanagement mit: Wir steuern Maschinen, Prozesse und Beschaffung nach der Energie, die jetzt verfügbar ist, und nach der Energie, die vorhergesagt wird.
+
 Open, before the text goes on the site:
 
-1. **"Study" or "use case"?** Resolved: the study is the full work; the use case below the box is a derived and much shortened part of it. The text keeps "study". Still open: add the sentence "The use case below is a short excerpt from this study." ("Das Anwendungsbeispiel unten ist ein kurzer Auszug aus dieser Studie."), so readers see how the two belong together?
-2. **Procurement**: does "steer procurement" mean buying energy (when and how much), or buying materials, or both?
-3. **The label in German**: "Messe" (as now) or "Event"?
+1. **Procurement**: does "steer procurement" mean buying energy (when and how much), or buying materials, or both?
+2. **The label in German**: "Messe" (as now) or "Event"?
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
