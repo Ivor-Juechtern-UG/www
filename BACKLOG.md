@@ -14,7 +14,7 @@ The event box for World of Concrete Europe 2027 (21 to 24 April 2027, Paris-Nord
 
 Open, before the text goes on the site:
 
-1. **"Study" or "use case"?** Is the study the same work as the use case below the box (the PLCnext Community article)? If so, should the box call it "use case" too, as the rest of the page does, or is the study a separate document?
+1. **"Study" or "use case"?** Resolved: the study is the full work; the use case below the box is a derived and much shortened part of it. The text keeps "study". Still open: add the sentence "The use case below is a short excerpt from this study." ("Das Anwendungsbeispiel unten ist ein kurzer Auszug aus dieser Studie."), so readers see how the two belong together?
 2. **Procurement**: does "steer procurement" mean buying energy (when and how much), or buying materials, or both?
 3. **The label in German**: "Messe" (as now) or "Event"?
 
