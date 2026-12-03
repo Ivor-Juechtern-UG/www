@@ -6,7 +6,7 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-None at the moment.
+1. **The event next year** (3 December 2026: "I am going to one event next year"). Which event is it: name, date, place, and the owner's role (speaker, exhibitor, visitor)? And should it go on the website, and where?
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
