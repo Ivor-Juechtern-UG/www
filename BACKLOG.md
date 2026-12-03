@@ -6,7 +6,7 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-None at the moment.
+1. **The place of the AI section** (3 December 2026): its articles are all drafts, so it is not on the home page yet. Once one is published, the section comes after Renewable Energy (order 1) and Computer Science (order 2), since it has no `order`. Last, or somewhere else?
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 

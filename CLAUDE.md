@@ -48,7 +48,7 @@ content/<section>/<article>/images/           shared by both languages
 ```
 
 - The file name gives the language and the address: `de-das-netz.md` becomes `/erneuerbare-energie/das-netz.html`, `en-the-grid.md` becomes `/english/renewable-energy/the-grid.html`. The folder pairs the translations.
-- Section name file: `title` (required) and `order`. Text below its frontmatter is the section's introduction on the home page.
+- Section name file: `title` (required) and `order`. Text below its frontmatter is the section's introduction on the home page. `order` sets the place of the section on the home page, lowest first (Renewable Energy 1, Computer Science 2); a section without it comes after those with one, by folder name. Give both languages' files the same `order`. Articles within a section are ordered the same way, by the `order` in their frontmatter.
 - Article frontmatter: `title` (required), `authors`, `image`, `explanation` (caption of the title photo), `order`, `toc: false` (not listed on the home page), `draft: true` (not published), `home: true` (the home page article).
 - A Markdown file without a language prefix (`discussion.md`, `ai/ai/ai.md`) is a note and is not published.
 - An article may exist in one language only. When an article exists in both, a change to one usually needs the same change in the other.
