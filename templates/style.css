@@ -244,6 +244,18 @@ section.reference
     border-bottom: 1px solid #000000;
 }
 
+/* The event above the reference: the same box, closed by the reference's
+   top line */
+section.reference.event
+{
+    border-bottom: none;
+}
+
+section.reference.event + section.reference
+{
+    margin-top: 0;
+}
+
 .reference-label
 {
     font-family: "Poiret One", sans-serif;
@@ -328,6 +340,12 @@ p.section-text
 .reference-logos img.reference-logo-square
 {
     height: 5rem;
+}
+
+/* The logo of World of Concrete Europe, as big as the square logo looks */
+.reference-logos img.event-logo
+{
+    height: 4.6rem;
 }
 
 a.reference-button

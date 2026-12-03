@@ -32,6 +32,24 @@
             </div>
         </div>
 
+        <!-- Event: where the use case below is showcased next, in the design of
+             the reference; its bottom line is the reference's top line -->
+        <section class="reference event">
+            <p class="reference-label">{{text.eventLabel}}</p>
+            <h2 class="reference-title">{{text.eventTitle}}</h2>
+            <div class="reference-figures">
+                <div><span class="reference-number">{{text.eventDays}}</span><span class="reference-unit">{{text.eventMonth}}</span></div>
+                <div><span class="reference-number">{{text.eventCity}}</span><span class="reference-unit">{{text.eventVenue}}</span></div>
+            </div>
+            <p class="reference-text">{{text.eventText1}}</p>
+            <p class="reference-text">{{text.eventText2}}</p>
+            <div class="reference-logos">
+                <img class="event-logo" src="{{root}}images/references/world-of-concrete-europe.svg" alt="World of Concrete Europe">
+                <img src="{{root}}images/references/oliva-energy.svg" alt="Oliva Energy">
+            </div>
+            <a class="reference-button" href="https://www.intermatconstruction.com/en/woce/presentation" hreflang="en">{{text.eventButton}}</a>
+        </section>
+
         <!-- Reference: use case by Phoenix Contact (texts in templates/texts/*.json) -->
         <section class="reference">
             <p class="reference-label">{{text.referenceLabel}}</p>
