@@ -6,7 +6,11 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-1. **The event next year** (3 December 2026: "I am going to one event next year"). To be announced on the website (decided the same day). Still open: which event is it: name, date, place, and the owner's role (speaker, exhibitor, visitor)?
+The event next year (asked for on 3 December 2026): World of Concrete Europe 2027, alongside INTERMAT in Paris (https://www.intermatconstruction.com/en/woce/presentation). To be announced on the home page in a box of its own between the introduction and the use case, in the same design: "Event" where the use case says "Reference", the name of the event as the title. A mockup is made; these are still open, before building it:
+
+1. **The owner's role at WOCE**: visitor, exhibitor or speaker? The draft text says "We will be there, glad to talk about energy management in concrete plants", which fits any role.
+2. **The label in German**: "Messe" (as in the mockup) or "Event"?
+3. **The dates**: a search gives 21 to 24 April 2027 from the organisers, some other listings say 24 to 27 April. The organisers' site cannot be opened from a cloud session (its host is not allowed); the owner checks it.
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
