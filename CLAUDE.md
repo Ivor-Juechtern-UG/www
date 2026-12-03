@@ -72,6 +72,7 @@ content/<section>/<article>/images/           shared by both languages
 - The logo is "Ij" in Poiret One, white on black, top left; the language buttons "Deutsch" and "English" touch, top right.
 - A link to a person's LinkedIn page: the LinkedIn logo and our own arrow, after their name (`svg.linkedin-icon` in `style.css` describes it). Keep the arrow's shape.
 - A photo that opens at full size shows our own small white magnifying glass with a plus in its bottom right corner (`svg.zoom-icon` in `style.css`). Like the arrow, it follows Poiret One: thin lines, cut ends, no line touching another. Keep its shape.
+- The logos of other organisations (De Hoop Pekso, Oliva Energy, Phoenix Contact, World of Concrete Europe) are shown as they are: never changed, never recoloured. When an organisation publishes its logo only as a soft picture, it is retraced as SVG, faithfully, so that it is sharp on every screen (`tools/trace-woce-logo.py`).
 
 ## Photos and privacy
 
@@ -87,6 +88,9 @@ content/<section>/<article>/images/           shared by both languages
 - `screenshots.js`: every page of a build at desktop and at phone width, and the pages that scroll sideways.
 - `compare-screenshots.py`: two folders of screenshots compared pixel by pixel, for example the builds of `main` and of a branch.
 - `icons.py`: our own icons (the arrow, the magnifying glass with a plus), drawn from their measurements; prints the SVG for `templates/index.html`.
+- `trace-woce-logo.py`: the logo of World of Concrete Europe, retraced as SVG from the organisers' picture: the lettering set in its font (Open Sans) and fitted letter by letter, the symbol as polygons. A model for retracing another logo.
+- `mockup-event-box.py`: the mockup of the event box on the home page, made on a copy of the build; a model for the next mockup.
+- `screenshot-area.js`: one area of the home page, in both languages, at desktop and at phone width; for the before and after of a mockup.
 
 ## Open work
 

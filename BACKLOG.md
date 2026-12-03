@@ -6,10 +6,17 @@ Open work on this repository, written so a later session can pick it up. An item
 
 Questions for the owner, asked one at a time (CLAUDE.md, Questions: one at a time). A question goes once it is resolved.
 
-The event next year (asked for on 3 December 2026): World of Concrete Europe 2027, alongside INTERMAT in Paris (https://www.intermatconstruction.com/en/woce/presentation). To be announced on the home page in a box of its own between the introduction and the use case, in the same design: "Event" where the use case says "Reference", the name of the event as the title. It is an additional showcase of the use case (energy optimisation for precast concrete), after SPS 2026; the draft text says so without naming who presents it: "Our use case below, energy optimisation for precast concrete, will be showcased once more: at the European meeting place of the concrete industry, alongside INTERMAT." A mockup is made. Confirmed on the organisers' page: 21 to 24 April 2027, Paris-Nord Villepinte Exhibition Centre.
+The event box for World of Concrete Europe 2027 (21 to 24 April 2027, Paris-Nord Villepinte) is built, with the logo retraced as SVG. Its texts are drafts; the owner wrote a first text on 3 December 2026, which is being reviewed:
 
-- **The logo** of World of Concrete Europe sits below the text, as the logos in the use case. The owner: use their original as it is, do not change it. The organisers' own version for a white background is a JPEG of 576 x 288 on the WOCE page (`/-/media/Project/Comexposium-Master1/Master1-intermat/woce/world-of-europe-europe-logo.jpg`), slightly soft on a phone. There is no SVG of it: the brochure has it only as pictures (white, for dark backgrounds), and the official media kit (https://media-kit.io/intermat-2027/) has SVGs of the INTERMAT logo only. A sharp version (SVG or EPS) would have to come from the organisers; the file can then be swapped.
-- **The texts** (label, text, button, in both languages): the owner writes them later. Still open there: "Messe" or "Event" as the German label (the mockup says "Messe").
+> We are attending EVENT NAME FROM TO IN PARIS.
+>
+> We will bring our study on Gas Replacement with Renewable Energy, Measurement and Utilisation of Missed Opportunities in Precast Concrete Plants, as well as our energy management capabilities and our capabilities to steer machines, processes and procurement based on available and predicted energy.
+
+Open, before the text goes on the site:
+
+1. **"Study" or "use case"?** Is the study the same work as the use case below the box (the PLCnext Community article)? If so, should the box call it "use case" too, as the rest of the page does, or is the study a separate document?
+2. **Procurement**: does "steer procurement" mean buying energy (when and how much), or buying materials, or both?
+3. **The label in German**: "Messe" (as now) or "Event"?
 
 ## 1. Photos with GPS locations, still reachable through old pull requests
 
