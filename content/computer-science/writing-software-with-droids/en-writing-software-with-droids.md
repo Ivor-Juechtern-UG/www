@@ -326,3 +326,17 @@ What a small company does to give continuity:
 2. Never depends on one person. When only one developer understands the product, the product has no continuity.
 3. Promises maintenance in writing, for years, and keeps the promise.
 4. Builds the reputation over the years, as the merchants of the Hansa did (Trust above): the name of the company stands behind the product.
+
+## The Seasoned Professional Survives
+
+There is nothing like a seasoned professional: a person who knows the industry and knows the problem, who judges the situation with one look and a few questions, and then gives professional advice.
+
+A droid may have all the knowledge. Wikipedia has all the knowledge, and the universities have all the knowledge. But the speed of the seasoned professional is unmatched: the seasoned professional has the knowledge, reads the room and reads the people. The seasoned professional also knows which question matters, and knows more than can be written down: tacit knowledge, as Michael Polanyi called it, "we know more than we can tell". A droid learns from what is written; a factory floor holds much that nobody ever wrote.
+
+So the seasoned professional stays, and the reputation of the seasoned professional stays with the seasoned professional (Trust above). One condition holds: the seasoned professional works with droids too. A seasoned professional who refuses droids is outpaced by a seasoned professional who uses droids.
+
+The lesson for people is to develop themselves: to become the seasoned professional of a field, by studying the reality of the field, its machines and its people, and describing that reality to droids and to people.
+
+Source:
+
+* M. Polanyi, *The Tacit Dimension*, University of Chicago Press, 1966.
