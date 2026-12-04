@@ -353,8 +353,10 @@ As said elsewhere in this article, LLMs are controlled in three ways:
 
 ![The lines between people, each connected with each: n people have n × (n − 1) / 2 lines.](images/complete-graphs-1-to-9.svg)
 
-One person alone has no line. Two people have one line between them. Three people have three lines, and each person has two. From four people on, it gets messy: nine people have 36 lines. Fred Brooks counted these lines in The Mythical Man-Month (1975): n people have n × (n − 1) / 2 lines between them.
+One person alone has no line. Two people have one line between them. Three people have three lines, and each person has two. From four people on, it gets messy: nine people have 36 lines. Fred Brooks counted these lines in The Mythical Man-Month (1975): n people have n × (n − 1) / 2 lines between them.[^brooks]
 
 ![Ten people: the newcomer in grey has 9 lines; the other 9 people share 36 lines among themselves.](images/complete-graph-10.svg)
 
 Now send one person into a group of nine, for example one new member to change a board. The newcomer has 9 lines; the nine others share 36 lines among themselves. The newcomer is in a very weak position, and has to be very ingenious to change anything. An LLM sent into a big existing code base is that newcomer: the code base talks to the LLM far more than the LLM talks to the code base.
+
+[^brooks]: Frederick P. Brooks Jr., *The Mythical Man-Month: Essays on Software Engineering*, Addison-Wesley, 1975; anniversary edition 1995.
