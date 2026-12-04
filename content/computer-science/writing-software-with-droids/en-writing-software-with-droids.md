@@ -282,3 +282,21 @@ Sources:
 * N. Luhmann, *Vertrauen: Ein Mechanismus der Reduktion sozialer Komplexität*, 1968.
 * R. Dunbar, *Neocortex size as a constraint on group size in primates*, Journal of Human Evolution 22(6), 1992.
 * N. N. Taleb, *Skin in the Game*, Random House, 2018.
+
+## Owning the Results
+
+A droid writes the code, and a human still owns the result. Owning means answering for the result: for the bug at three in the morning, for the controller that trips a breaker, for the customer who asks why. A droid cannot answer for anything (Trust above). Someone has to sign the work, and the one who signs is a human.
+
+So the developer's job moves. Less of the job is writing code; more of the job is deciding what to build, specifying the work, reviewing what the droid made, and accepting the result as its owner. The job of the programmer moves toward the job of product management and product implementation.
+
+The juniors feel the move first. Writing the routine code was the junior's work, and a droid now writes the routine code cheaper. A study of Stanford University from 2025 found that, since late 2022, employment of developers aged 22 to 25 in the occupations most exposed to AI fell by about 13%, while older workers held steady. The money freed from the juniors does not simply go to the seniors; that the seniors become worth more is an inference, not yet a measurement.
+
+Two warnings belong to the move.
+
+1. Reviewing is not easier than writing. To own the result of a droid, the reviewer must see what the droid got wrong, and seeing that takes the depth the reviewer once gained by writing code. A reviewer without that depth signs what the reviewer does not understand.
+2. Today's juniors are tomorrow's seniors. When nobody hires juniors, nobody grows into the depth that reviewing and owning demand. The skills fade where the machine does the work, and are missing exactly when the machine fails. A company that cuts every junior today buys its seniors of tomorrow from others, or does without them.
+
+Sources:
+
+* E. Brynjolfsson, B. Chandar, R. Chen, *Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence*, Stanford Digital Economy Lab, 2025.
+* L. Bainbridge, *Ironies of Automation*, Automatica 19(6), 1983: the more is automated, the more the remaining human work demands skill, and the less the human practises it.
