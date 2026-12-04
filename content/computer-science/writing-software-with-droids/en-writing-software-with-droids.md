@@ -291,6 +291,15 @@ So the developer's job moves. Less of the job is writing code; more of the job i
 
 The juniors feel the move first. Writing the routine code was the junior's work, and a droid now writes the routine code cheaper. A study of Stanford University from 2025 found that, since late 2022, employment of developers aged 22 to 25 in the occupations most exposed to AI fell by about 13%, while older workers held steady. The money freed from the juniors does not simply go to the seniors; that the seniors become worth more is an inference, not yet a measurement.
 
+How the job changes, looking forward:
+
+1. Writing became cheap; owning did not. Everybody can now have software written. Not everybody has learned to own software.
+2. Learning to own becomes paramount. Owning rests on trust, and trust needs someone who can lose something, as the merchant's mark stood for the merchant of the Hansa (Trust above).
+3. The seniors move from writing to specifying, checking and owning.
+4. The people who learned to write software now learn to review software. Reviewing demands massive reading skills and cognitive skills: to read code the reviewer did not write, to hold the whole in mind, and to see what is missing.
+5. The juniors go into apprenticeship: paired with seniors, using droids from the first day, and trained early to review and to understand the domain.
+6. Custom software becomes affordable for small companies. The software wraps around the business, not the business around the software, as long as someone owns the wrapping.
+
 Two warnings belong to the move.
 
 1. Reviewing is not easier than writing. To own the result of a droid, the reviewer must see what the droid got wrong, and seeing that takes the depth the reviewer once gained by writing code. A reviewer without that depth signs what the reviewer does not understand.
