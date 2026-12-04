@@ -309,3 +309,20 @@ Sources:
 
 * E. Brynjolfsson, B. Chandar, R. Chen, *Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence*, Stanford Digital Economy Lab, 2025.
 * L. Bainbridge, *Ironies of Automation*, Automatica 19(6), 1983: the more is automated, the more the remaining human work demands skill, and the less the human practises it.
+
+## Continuity
+
+The section above is about the people. This section is about the companies, above all the small and medium-sized companies.
+
+A small software company used to sell the skill of writing software: a few developers who could write what the customer needed. A droid now writes much of that code. What the small company sells changes, from the skill of writing software to ownership, reputation and continuity.
+
+Continuity is the promise that the company will be there tomorrow: to own the software, to fix the software, to maintain the software. The big companies could always give that promise: support contracts, long-term maintenance, a name that outlives any single developer. The small companies now have to learn to give that promise too, because the customer can have code written anywhere, but cannot get continuity anywhere.
+
+Continuity is owned on the level of the product, not on the level of the if-else statement. The customer does not ask who wrote a line. The customer asks whether the product still works in five years, who answers the telephone when the product fails, and whether the product grows with the business.
+
+What a small company does to give continuity:
+
+1. Owns the product, not the lines: the specification, the tests, the decisions and the reasons for the decisions, written down where the next person finds them.
+2. Never depends on one person. When only one developer understands the product, the product has no continuity.
+3. Promises maintenance in writing, for years, and keeps the promise.
+4. Builds the reputation over the years, as the merchants of the Hansa did (Trust above): the name of the company stands behind the product.
