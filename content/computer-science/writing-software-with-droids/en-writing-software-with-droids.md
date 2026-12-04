@@ -282,3 +282,81 @@ Sources:
 * N. Luhmann, *Vertrauen: Ein Mechanismus der Reduktion sozialer Komplexität*, 1968.
 * R. Dunbar, *Neocortex size as a constraint on group size in primates*, Journal of Human Evolution 22(6), 1992.
 * N. N. Taleb, *Skin in the Game*, Random House, 2018.
+
+## Owning the Results
+
+A droid writes the code, and a human still owns the result. Owning means answering for the result: for the bug at three in the morning, for the controller that trips a breaker, for the customer who asks why. A droid cannot answer for anything (Trust above). Someone has to sign the work, and the one who signs is a human.
+
+So the developer's job moves. Less of the job is writing code; more of the job is deciding what to build, specifying the work, reviewing what the droid made, and accepting the result as its owner. The job of the programmer moves toward the job of product management and product implementation.
+
+The juniors feel the move first. Writing the routine code was the junior's work, and a droid now writes the routine code cheaper. A study of Stanford University from 2025 found that, since late 2022, employment of developers aged 22 to 25 in the occupations most exposed to AI fell by about 13%, while older workers held steady. The money freed from the juniors does not simply go to the seniors; that the seniors become worth more is an inference, not yet a measurement.
+
+How the job changes, looking forward:
+
+1. Writing became cheap; owning did not. Everybody can now have software written. Not everybody has learned to own software.
+2. Learning to own becomes paramount. Owning rests on trust, and trust needs someone who can lose something, as the merchant's mark stood for the merchant of the Hansa (Trust above).
+3. The seniors move from writing to specifying, checking and owning.
+4. The people who learned to write software now learn to review software. Reviewing demands massive reading skills and cognitive skills: to read code the reviewer did not write, to hold the whole in mind, and to see what is missing.
+5. The juniors go into apprenticeship: paired with seniors, using droids from the first day, and trained early to review and to understand the domain.
+6. Custom software becomes affordable for small companies. The software wraps around the business, not the business around the software, as long as someone owns the wrapping.
+
+Two warnings belong to the move.
+
+1. Reviewing is not easier than writing. To own the result of a droid, the reviewer must see what the droid got wrong, and seeing that takes the depth the reviewer once gained by writing code. A reviewer without that depth signs what the reviewer does not understand.
+2. Today's juniors are tomorrow's seniors. When nobody hires juniors, nobody grows into the depth that reviewing and owning demand. The skills fade where the machine does the work, and are missing exactly when the machine fails. A company that cuts every junior today buys its seniors of tomorrow from others, or does without them.
+
+Sources:
+
+* E. Brynjolfsson, B. Chandar, R. Chen, *Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence*, Stanford Digital Economy Lab, 2025.
+* L. Bainbridge, *Ironies of Automation*, Automatica 19(6), 1983: the more is automated, the more the remaining human work demands skill, and the less the human practises it.
+
+## Continuity
+
+The section above is about the people. This section is about the companies, above all the small and medium-sized companies.
+
+A small software company used to sell the skill of writing software: a few developers who could write what the customer needed. A droid now writes much of that code. What the small company sells changes, from the skill of writing software to ownership, reputation and continuity.
+
+Continuity is the promise that the company will be there tomorrow: to own the software, to fix the software, to maintain the software. The big companies could always give that promise: support contracts, long-term maintenance, a name that outlives any single developer. The small companies now have to learn to give that promise too, because the customer can have code written anywhere, but cannot get continuity anywhere.
+
+Continuity is owned on the level of the product, not on the level of the if-else statement. The customer does not ask who wrote a line. The customer asks whether the product still works in five years, who answers the telephone when the product fails, and whether the product grows with the business.
+
+What a small company does to give continuity:
+
+1. Owns the product, not the lines: the specification, the tests, the decisions and the reasons for the decisions, written down where the next person finds them.
+2. Never depends on one person. When only one developer understands the product, the product has no continuity.
+3. Promises maintenance in writing, for years, and keeps the promise.
+4. Builds the reputation over the years, as the merchants of the Hansa did (Trust above): the name of the company stands behind the product.
+
+## The Seasoned Professional Survives
+
+There is nothing like a seasoned professional: a person who knows the industry and knows the problem, who judges the situation with one look and a few questions, and then gives professional advice.
+
+A droid may have all the knowledge. Wikipedia has all the knowledge, and the universities have all the knowledge. But the speed of the seasoned professional is unmatched: the seasoned professional has the knowledge, reads the room and reads the people. The seasoned professional also knows which question matters, and knows more than can be written down: tacit knowledge, as Michael Polanyi called it, "we know more than we can tell". A droid learns from what is written; a factory floor holds much that nobody ever wrote.
+
+So the seasoned professional stays, and the reputation of the seasoned professional stays with the seasoned professional (Trust above). One condition holds: the seasoned professional works with droids too. A seasoned professional who refuses droids is outpaced by a seasoned professional who uses droids.
+
+The lesson for people is to develop themselves: to become the seasoned professional of a field, by studying the reality of the field, its machines and its people, and describing that reality to droids and to people.
+
+Source:
+
+* M. Polanyi, *The Tacit Dimension*, University of Chicago Press, 1966.
+
+## How to Transition
+
+How to transition an existing code base to writing with LLMs.
+
+As said elsewhere in this article, LLMs are controlled in three ways:
+
+1. Through specifying their behaviour: their main file, CLAUDE.md, and the coding standards, CONTRIBUTING.md.
+2. Through the prompt you give them for the current task, and how you guide them.
+3. Through where you send them. As explained under Drift, LLMs continue whatever is in front of them: send them to a bad place, and they turn bad. They get influenced like a person.
+
+![The lines between people, each connected with each: n people have n × (n − 1) / 2 lines.](images/complete-graphs-1-to-9.svg)
+
+One person alone has no line. Two people have one line between them. Three people have three lines, and each person has two. From four people on, it gets messy: nine people have 36 lines. Fred Brooks counted these lines in The Mythical Man-Month (1975): n people have n × (n − 1) / 2 lines between them.[^brooks]
+
+![Ten people: the newcomer in grey has 9 lines; the other 9 people share 36 lines among themselves.](images/complete-graph-10.svg)
+
+Now send one person into a group of nine, for example one new member to change a board. The newcomer has 9 lines; the nine others share 36 lines among themselves. The newcomer is in a very weak position, and has to be very ingenious to change anything. An LLM sent into a big existing code base is that newcomer: the code base talks to the LLM far more than the LLM talks to the code base.
+
+[^brooks]: Frederick P. Brooks Jr., *The Mythical Man-Month: Essays on Software Engineering*, Addison-Wesley, 1975; anniversary edition 1995.
