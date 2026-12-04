@@ -340,3 +340,21 @@ The lesson for people is to develop themselves: to become the seasoned professio
 Source:
 
 * M. Polanyi, *The Tacit Dimension*, University of Chicago Press, 1966.
+
+## How to Transition
+
+How to transition an existing code base to writing with LLMs.
+
+As said elsewhere in this article, LLMs are controlled in three ways:
+
+1. Through specifying their behaviour: their main file, CLAUDE.md, and the coding standards, CONTRIBUTING.md.
+2. Through the prompt you give them for the current task, and how you guide them.
+3. Through where you send them. As explained under Drift, LLMs continue whatever is in front of them: send them to a bad place, and they turn bad. They get influenced like a person.
+
+![The lines between people, each connected with each: n people have n × (n − 1) / 2 lines.](images/complete-graphs-1-to-9.svg)
+
+One person alone has no line. Two people have one line between them. Three people have three lines, and each person has two. From four people on, it gets messy: nine people have 36 lines. Fred Brooks counted these lines in The Mythical Man-Month (1975): n people have n × (n − 1) / 2 lines between them.
+
+![Ten people: the newcomer in grey has 9 lines; the other 9 people share 36 lines among themselves.](images/complete-graph-10.svg)
+
+Now send one person into a group of nine, for example one new member to change a board. The newcomer has 9 lines; the nine others share 36 lines among themselves. The newcomer is in a very weak position, and has to be very ingenious to change anything. An LLM sent into a big existing code base is that newcomer: the code base talks to the LLM far more than the LLM talks to the code base.
