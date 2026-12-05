@@ -222,6 +222,8 @@ Sources:
 
 ![The Droids are not magic. Parts of your work can drift apart w/o you or your Droids noticing.](images/IMG_5163.jpeg)
 
+![](images/IMG_5162.jpeg)
+
 ## The Direction
 
 Careful, not bravado. AI is new and uncertain: providers change, funding may shrink, prices may rise, as TL;DR 1 says: in case you cannot pay for AI, or in case AI vanishes. But competitors use AI too, so standing still is also a risk.
