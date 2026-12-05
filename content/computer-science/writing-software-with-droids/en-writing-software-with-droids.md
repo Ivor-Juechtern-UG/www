@@ -11,7 +11,7 @@ LLMS ARE LED BY CONTEXT THE ROLE OF THE HUMAN IS TO SPECIFY IT, CHECL THE WORK A
 
 A large language model is led by the mission the large language model is given, and also by the place where the large language model is sent to work: the code, the texts and the habits the large language model finds there. When the culture of the place differs from the mission, the large language model gets carried away. The large language model starts to replicate the place, instead of improving the place.
 
-In the words of a droid: "I copied the pattern the file already uses."
+![](images/IMG_5159.jpeg)
 
 A good place strengthens the mission. A place that follows the rules of the mission shows the large language model, line by line, what the rules mean. A place that breaks the rules teaches the large language model to break the rules too, however clearly the rules are written.
 
