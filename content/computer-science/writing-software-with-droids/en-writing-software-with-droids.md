@@ -269,7 +269,7 @@ The Hanseatic League was at its height in the 14th and 15th centuries, and trade
 
 With droids, we come back to the situation of the Hansa. Producing has become nearly free; checking has become expensive again. Is this real? Who wrote this? Does this work? When buyers cannot check quality, bad offers drive out good ones, and buyers retreat to the sellers they know. Trust becomes scarce again, so trust becomes valuable again.
 
-![Blaise Metreweli, the head of MI6, in [BBC News](https://www.bbc.com/news/articles/c63rgz4d957qo).](images/IMG_5161.jpeg)
+![Blaise Metreweli, the head of MI6, in BBC News: https://www.bbc.com/news/articles/c63rgz4d957qo](images/IMG_5161.jpeg)
 
 Why trust in people remains, and could become more important:
 
