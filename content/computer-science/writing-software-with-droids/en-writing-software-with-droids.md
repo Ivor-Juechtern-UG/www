@@ -357,6 +357,20 @@ Sources:
 * E. Brynjolfsson, B. Chandar, R. Chen, *Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence*, Stanford Digital Economy Lab, 2025.
 * L. Bainbridge, *Ironies of Automation*, Automatica 19(6), 1983: the more is automated, the more the remaining human work demands skill, and the less the human practises it.
 
+## Droids and Your Cost
+
+This relates closely to LLMs and the Jobs of the Future, another article I am writing.
+
+A core thought in it is that responsibility still lies w/ people.
+
+Droids cannot be fined or sent to prison. People can. Crime and Punishment is the last line of defence of the civilised order.
+
+Even if we do not go to extremes like fine and prison, we can lose in many ways: reputation, trust, relationships, our job.
+
+A Droid, giving you opinions or making proposals, can never know this complex web in its whole delicate intricacy.
+
+The ultimate responsibility is yours.
+
 ## Continuity
 
 The section above is about the people. This section is about the companies, above all the small and medium-sized companies.
