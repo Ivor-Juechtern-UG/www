@@ -1,11 +1,31 @@
 ---
 title: Writing Software w/ Droids
 draft: true
-authors: 
+authors: Ivor Jüchtern
 explanation: A long read, researched in depth, between an article and a book.
 ---
 
 LLMS ARE LED BY CONTEXT THE ROLE OF THE HUMAN IS TO SPECIFY IT, CHECL THE WORK AND BE A CONSTANT GUARDIAN OF THE CONTEXT, WHICH LEADS TO VALUE LINK TO VALUE ARTICLE
+
+Before we begin, this article has been completely thought up and written by me using the fingers system.
+
+## Introduction
+
+I began writing software in 1982, age 12, helping my father write warehouse automation for his job as Head of R&D.
+
+This was about 10-15 years before a very slow Internet became publicly available. Most of the current programming languages and frameworks did not exist. JavaScript was born 13 years later in 1995. TypeScript was born 30 years later in 2012. Microsoft Windows did not exist either. Apple II was born 5 years after me, in 1977, so by 1982, when my interest in computing began, it was well established and became my first computer.
+
+So I saw the birth and the baby years and the teenage years and the maturity of most of the technologies in use today. This gives me one advantage, I need to only learn the differences. This makes understanding the next thing easier.
+
+## What this Article is About?
+
+I began Turing the LLMs once they began publicly available during COVID.
+
+Turing means, to talk to a Machine and see whether it answers like a person. For this I created a Narrative, a collection of Characters, Relationship and Events and asked the LLMs to play them, while I took upon myself one of the roles. The early LLMs were terrible and could not keep straight what happened in the morning and what in the afternoon. Gradually that improved and once they could keep a Narrative of about one week history and one week into the future, I decided to try LLM for software.
+
+This article documents some of the conclusions from this journey in a "lived experience w/ some reflection" sort of way. I have not done significant repetitions beyond my personal work and it has not been peer reviewed. I hope it will be useful to someone, if not as learning, then perhaps as an acknowledgement or inspiration; or a bit of Schadenfreude, that they are doing it better than me. I do not mind.
+
+IF you find it interesting, I would gladly read about it; I'd also answer questions. My mail is ij@ivorjuechtern.de.
 
 ## The Mission and the Place
 
