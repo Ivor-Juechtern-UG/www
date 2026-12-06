@@ -5,6 +5,8 @@ authors: Ivor Jüchtern
 explanation: A long read, researched in depth, between an article and a book.
 ---
 
+About the title. As a Star Wars generation, my vision of the future is Star Wars. People accompanied by droids, where the human part strongly remains. I do not think the future will be dystopian. I also do not think the good will win. I think, with Tony Benn, that every generation has to fight the same battles again, and that there is no final victory and no final defeat.
+
 LLMS ARE LED BY CONTEXT THE ROLE OF THE HUMAN IS TO SPECIFY IT, CHECL THE WORK AND BE A CONSTANT GUARDIAN OF THE CONTEXT, WHICH LEADS TO VALUE LINK TO VALUE ARTICLE
 
 Before we begin, this article has been completely thought up and written by me using the fingers system.
@@ -214,6 +216,14 @@ Source:
 4. Learn from the droid (Learn above): ask for the roots of what you do.
 5. Move toward what stays scarce: knowing the domain, shaping the architecture, accepting the work as its owner (the castle above).
 6. You do not have to change who you are. Write the way you think, and let the droid translate.
+
+## Scope and Extent of Engaging Droids
+
+I never liked autocomplete. I like my own thoughts.
+
+The paper clip was famous for the fact that one knew it was starting, for the computer ground to a halt. The first thing we did was to disable/uninstall it. I do not remember anymore which.
+
+Re: droids, everyone should find one's safe space. One can make droids write letter by letter, word by word, operator by operator. Or wildly prototype.
 
 ## Working with Claude for people w/ severe ADHD
 
