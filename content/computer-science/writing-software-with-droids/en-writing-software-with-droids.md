@@ -195,6 +195,15 @@ Source:
 5. Move toward what stays scarce: knowing the domain, shaping the architecture, accepting the work as its owner (the castle above).
 6. You do not have to change who you are. Write the way you think, and let the droid translate.
 
+## Working with Claude for people w/ severe ADHD
+
+Add to CLAUDE.md instructions such as:
+
+* Answer only what is asked w/o loading it w/ additional findings and next questions. Keep these in the background.
+* If you have more than one question, keep the list and ask me one question at a time.
+
+This, of course, requires discipline to follow up, so do only if you have it.
+
 ## A Tool, like a Hammer
 
 AI is a tool, as a hammer is a tool. Every tool made certain jobs easier, and one way or another made people unemployed: the power loom, the tractor, the cash machine. People reoriented themselves. After cash machines arrived, the number of bank tellers grew for decades, and the teller's job moved from counting cash to advising customers. Automation usually replaces tasks, not whole jobs, and creates demand for the work around the machine.
